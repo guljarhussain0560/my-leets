@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
 | [1189-maximum-number-of-balloons](https://github.com/guljarhussain0560/my-leets/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/guljarhussain0560/my-leets/tree/master/1844-replace-all-digits-with-characters) |
 ## Counting
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/guljarhussain0560/my-leets/tree/master/0027-remove-element) |
+| [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/guljarhussain0560/my-leets/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/guljarhussain0560/my-leets/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
@@ -83,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/guljarhussain0560/my-leets/tree/master/3934-smallest-unique-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
 <!---LeetCode Topics End-->
