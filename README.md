@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/guljarhussain0560/my-leets/tree/master/1189-maximum-number-of-balloons) |
+| [1844-replace-all-digits-with-characters](https://github.com/guljarhussain0560/my-leets/tree/master/1844-replace-all-digits-with-characters) |
 ## Counting
 |  |
 | ------- |
