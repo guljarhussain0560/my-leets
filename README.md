@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/guljarhussain0560/my-leets/tree/master/0027-remove-element) |
 | [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
+| [1992-find-all-groups-of-farmland](https://github.com/guljarhussain0560/my-leets/tree/master/1992-find-all-groups-of-farmland) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/guljarhussain0560/my-leets/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/guljarhussain0560/my-leets/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
@@ -44,10 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/guljarhussain0560/my-leets/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/guljarhussain0560/my-leets/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/guljarhussain0560/my-leets/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/guljarhussain0560/my-leets/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
@@ -89,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/guljarhussain0560/my-leets/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
