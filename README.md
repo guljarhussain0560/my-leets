@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/guljarhussain0560/my-leets/tree/master/0848-shifting-letters) |
 | [1992-find-all-groups-of-farmland](https://github.com/guljarhussain0560/my-leets/tree/master/1992-find-all-groups-of-farmland) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/guljarhussain0560/my-leets/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/guljarhussain0560/my-leets/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/guljarhussain0560/my-leets/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/guljarhussain0560/my-leets/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/guljarhussain0560/my-leets/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
