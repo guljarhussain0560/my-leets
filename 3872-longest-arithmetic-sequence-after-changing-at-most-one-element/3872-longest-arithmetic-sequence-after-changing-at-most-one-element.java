@@ -1,69 +1,57 @@
 class Solution {
     public int longestArithmetic(int[] nums) {
         int n = nums.length;
-        if (n <= 2) return n;
+        if (n <= 3) return n == 3 &&
+            ((long) nums[2] - nums[0]) % 2 != 0
+            ? 3 : n;
 
-        int[] left = new int[n];
-        int[] right = new int[n];
+        int ans = 3;
+        int l = 0;
 
-        left[0] = 1;
-        left[1] = 2;
+        while (l < n - 1) {
+            long d = (long) nums[l + 1] - nums[l];
+            int r = l + 1;
 
-        for (int i = 2; i < n; i++) {
-            if ((long) nums[i] - nums[i - 1] ==
-                (long) nums[i - 1] - nums[i - 2]) {
-                left[i] = left[i - 1] + 1;
-            } else {
-                left[i] = 2;
+            // Find the current arithmetic run
+            while (r + 1 < n &&
+                   (long) nums[r + 1] - nums[r] == d) {
+                r++;
             }
-        }
 
-        right[n - 1] = 1;
-        right[n - 2] = 2;
+            // Extend by changing one endpoint
+            ans = Math.max(ans, Math.min(n, r - l + 2));
 
-        for (int i = n - 3; i >= 0; i--) {
-            if ((long) nums[i + 1] - nums[i] ==
-                (long) nums[i + 2] - nums[i + 1]) {
-                right[i] = right[i + 1] + 1;
-            } else {
-                right[i] = 2;
-            }
-        }
+            // Change the next element and connect both runs
+            if (r + 2 < n &&
+                (long) nums[r + 2] - nums[r] == 2 * d) {
 
-        int ans = 2;
+                int k = r + 2;
 
-        for (int i = 0; i < n; i++) {
-
-            // Change an element at either end
-            if (i > 0)
-                ans = Math.max(ans, left[i - 1] + 1);
-
-            if (i < n - 1)
-                ans = Math.max(ans, right[i + 1] + 1);
-
-            // Change an element in the middle
-            if (i > 0 && i < n - 1) {
-                long gap = (long) nums[i + 1] - nums[i - 1];
-
-                if (gap % 2 != 0) continue;
-
-                long d = gap / 2;
-
-                int l = 1;
-                int r = 1;
-
-                if (i >= 2 &&
-                    (long) nums[i - 1] - nums[i - 2] == d) {
-                    l = left[i - 1];
+                while (k + 1 < n &&
+                       (long) nums[k + 1] - nums[k] == d) {
+                    k++;
                 }
 
-                if (i + 2 < n &&
-                    (long) nums[i + 2] - nums[i + 1] == d) {
-                    r = right[i + 1];
+                ans = Math.max(ans, k - l + 1);
+            }
+
+            // Change the preceding element
+            if (l >= 2 &&
+                (long) nums[l] - nums[l - 2] == 2 * d) {
+
+                int k = l - 2;
+
+                while (k > 0 &&
+                       (long) nums[k] - nums[k - 1] == d) {
+                    k--;
                 }
 
-                ans = Math.max(ans, l + 1 + r);
+                ans = Math.max(ans, r - k + 1);
             }
+
+            if (ans == n) return n;
+
+            l = r;
         }
 
         return ans;
